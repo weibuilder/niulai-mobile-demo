@@ -1,3 +1,3 @@
 :HL["/niulai-mobile-demo/_next/static/css/ab3790167c24a8e0.css","style"]
 :HL["/niulai-mobile-demo/assets/niulai-mobile.glb?v=idle-v6","fetch",{"crossOrigin":"anonymous","type":"model/gltf-binary"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"vK3xy5tepRD4RzA5liR7_"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"3D83pXV_Nkey11ri2-NmQ"}
